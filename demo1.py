@@ -32,3 +32,8 @@ arr = [1,2,[1,2],"Ni hao","c","d"]
 # print(arr[-5:-2])
 print(arr[2:5:-1])
 #Từ 2 đến 4 step = 2
+# https://colab.research.google.com/drive/1m1fb-eEFQyMbnTvEH9-6qZAxH1CS-jLZ#scrollTo=rvyAswIqFA4B
+
+
+
+print("sa1")
