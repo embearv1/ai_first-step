@@ -34,6 +34,6 @@ print(arr[2:5:-1])
 #Từ 2 đến 4 step = 2
 # https://colab.research.google.com/drive/1m1fb-eEFQyMbnTvEH9-6qZAxH1CS-jLZ#scrollTo=rvyAswIqFA4B
 
-
+#https://drive.google.com/drive/folders/1t1bs589qbjWsllplhDCeSr94nJUCzDbU link code cua thay
 
 print("sa1")
